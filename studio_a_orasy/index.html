@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Studio à louer à Orsay</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f8f8f8;
+    color: #333;
+}
+header {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+.container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+h1 { margin-bottom: 0.5rem; }
+p { margin: 0.5rem 0; }
+.contact-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 15px 0;
+    background-color: #4CAF50;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.contact-btn:hover {
+    background-color: #45a049;
+}
+/* Diaporama */
+.slideshow-container {
+    position: relative;
+    max-width: 100%;
+    margin: auto;
+}
+.slides {
+    display: none;
+    width: 100%;
+    border-radius: 10px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Studio Alloué à Orsay</h1>
+</header>
+
+<div class="container">
+
+    <div class="slideshow-container">
+        <img class="slides" src="photos/photo1.jpg" alt="Photo 1">
+        <img class="slides" src="photos/photo2.jpg" alt="Photo 2">
+        <img class="slides" src="photos/photo3.jpg" alt="Photo 3">
+    </div>
+
+    <h2>Description</h2>
+    <p>Studio agréable et lumineux à Orsay, proche des commerces et des transports. Idéal pour étudiant ou jeune actif.</p>
+
+    <h2>Informations principales</h2>
+    <ul>
+        <li>Surface : 25 m² (modifiable)</li>
+        <li>Loyer : 650€ / mois charges comprises (modifiable)</li>
+        <li>Étage : 2ème (modifiable)</li>
+        <li>Meublé : oui / non (modifiable)</li>
+        <li>Balcon : oui / non (modifiable)</li>
+    </ul>
+
+    <a class="contact-btn" href="mailto:studio.a.orsay@gmail.com">Me contacter</a>
+
+</div>
+
+<script>
+let slideIndex = 0;
+function showSlides() {
+    let slides = document.getElementsByClassName("slides");
+    for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+    }
+    slideIndex++;
+    if (slideIndex > slides.length) {slideIndex = 1;}
+    slides[slideIndex-1].style.display = "block";
+    setTimeout(showSlides, 3000); // change toutes les 3 secondes
+}
+showSlides();
+</script>
+
+</body>
+</html>
